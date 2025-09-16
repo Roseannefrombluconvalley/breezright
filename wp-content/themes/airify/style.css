@@ -1,0 +1,24 @@
+/*
+Theme Name: Airify
+Description: Airify is a modern and clean Gutenverse theme designed for creating a website for Air Conditioners, HVAC Repair & Maintenance Services, Repairment, Handyman, Ventilation, Air Conditioning, or any other home care services.
+Author: Jegtheme
+Author URI: https://support.jegtheme.com/
+Theme URI: https://fse.jegtheme.com/airify/
+Version: 1.0.0
+Stable tag: 1.0.0
+Requires at least: 6.5
+Tested up to: 6.6
+Requires PHP: 7.0
+License: GNU General Public License v3 or later.
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: airify
+Tags: block-patterns,block-styles,custom-menu,editor-style,full-site-editing,template-editing
+Copyright: © Jegtheme. All rights reserved.
+*/
+
+:root{
+    
+}
+.editor-styles-wrapper .block-editor-block-list__layout.is-root-container > .block-library-block__reusable-block-container {
+    max-width: 100%;
+}
